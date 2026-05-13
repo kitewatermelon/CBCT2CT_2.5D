@@ -3,6 +3,9 @@
 **Yeson Su Park**<sup>1</sup>, **Ji Hye Won**<sup>1, 2*</sup>
 
 ---
+## Architectures
+
+![image](assets/fig1.png)
 
 ## Environment Setup
 
